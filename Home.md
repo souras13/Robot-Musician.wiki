@@ -28,13 +28,15 @@ Haile with Gil.
 The Toyota Partner Robots are a series of humanoid robots developed by Toyota. They debuted playing music on drums and trumpets at the 2005 World EXPO in Aichi, Japan. There are 5 robots in all, most of which have different movement systems. The 5 robots are: Version 1 (bipedal robot), Version 2 (Segway-like wheels), Version 3 (Segway-like wheels), Version 4 (unique wire system) and the i-Foot (mountable with 2 legs). In July 2009, Toyota released a video of the running and standing skills of their partner robot. The robot reaches 7 km/hour, however walking and running can only be achieved on flat surfaces.In 2017, Toyota released its third-generation of humanoid robots, T-HR3, which will be used in space travel.
 
 ![](https://media.gettyimages.com/photos/the-toyota-partner-robot-designed-to-assist-the-elderly-plays-the-at-picture-id649026629)
- Toyato partner robot.
+ 
+Toyato partner robot.
 
 ### c)SHIMON ROBOTIC MUSICIAN
  Shimon is a robotic musician, built to explore and research robotic musical improvisation in human-robot joint ensembles. I worked on it in Gil Weinberg’s Georgia Tech Center for Music Technology.
 
 Recognizing that music is not just about note production, but also about communicating with band members and audiences, I set out adding a socially expressive head to the robot. Using a combination of techniques from animation, architecture, motion design, and mechanical engineering, this non-anthropomorphic robot is capable of high expressivity, despite very few degrees-of-freedom. The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
  ![](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon_1920x552.jpg)
+
 Shimon robot.
 
 
@@ -43,6 +45,7 @@ Shimon robot.
 This concept eventually grew into the idea of creating an entire band of robots. The four robots took about nine months to build and were created from electronic components of decommissioned photocopy-card vending machines (which formed part of Locke's daytime career),various scavenged parts and some advanced equipment. The construction of the band was assisted with a grant by the Hamilton Community Arts Council.
 ![](https://elsewhere.scdn3.secure.raxcdn.com/images/v95000/articles/the_trons.jpg)
 ![](http://www.eggshell-robotics.com/pictures/the-trons-detail.png)
+
 The Trons
 
 ### e)Robot party drumkit
@@ -57,16 +60,19 @@ Robot party drumkit.
 ### d)Compressorhead
  Compressorhead is a project of Berlin-based artist Frank Barnes and collaborators Markus Kolb and Stock Plum consisting of a robot "band" that plays on real electric and acoustic instruments. The robots are made from recycled parts and are controlled via a MIDI sequencer.
 ![](http://assets.blabbermouth.net/media/CompressorheadBand2013_638.jpg)
+
 Compressorhead
 
   
+## DIY projects referred:
+
+ a)Robot arm using arudino (source:https://www.youtube.com/watch?v=_B3gWd3A_SI)
+
+ b)Robot party drumkit(source:https://www.instructables.com/id/Robot-Party-Drumkit/)
+
+c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 
 
-
-1.Have you referred to any kind of DIY projects?
-   Yes we do have referred to many kind of DIY projects in youtube such as:
-
-   Robot arm using arudino (source:https://www.youtube.com/watch?v=_B3gWd3A_SI)
 
 
 
