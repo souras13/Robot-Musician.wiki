@@ -1,6 +1,6 @@
 # Robot Musician
 ## Need Statement.
-For an upcoming event in KLETECH there is need for the robot which can play musical instrument to entertain audience.
+For an upcoming event in KLETECH and also to meet the need of various music lovers there is need for the robot which can play musical instrument to entertain audience.
 ## Gathering Pertinent Information
 ### Introduction
   Our team has referred to many websites and existing examples related to the Robot Musicians.Youtube,wikipedia,arudino and other leading websites are our references.As there are unavailability of the musicians at the time needed,normal people cant afford their expenses.In order to meet all the expectations there is a need of Robot Musicians.
