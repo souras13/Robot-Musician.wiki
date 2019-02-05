@@ -72,16 +72,15 @@ Compressorhead
 
 c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 
+d)
 
-
-
-
-1. What are the components needed for making the project and their principles?
-    
-
-
- |Sl.No.|Component name|Principle|link|
- |1.|Arduino mega|-|https://www.arduino.cc/|
+## Components and subcomponents used and their working principles
+|Sl.No.|Component name|Principle|Quantity|
+|------|--------------|----------|-------|
+|01.|Arduino Mega|-|01|
+|02.|DC Motors|Electromagnetic induction|02|
+|03.|Servo motors|pulse width modulation signal|02|
+|04.|
 1. what are the source of reference for the project?
 1. What is cost of estimation of robot?
 1.observe in local market, and various labs of the colleges and in and around your locality to find out relevant hints and ideas which can be helpful for your project.List out at least 5 such observations,for each observation give A brief description with images. 
