@@ -89,7 +89,9 @@ d)
 |08.|DC adapter|mutual induction|01|
 
 ##  Local market, and various labs of the colleges and in and around locality to find out relevant hints and ideas which can be helpful for the project.
+
 a)Tweak labs,KLETECH,Vidyanagar,Hubli.
+
 b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 
 
