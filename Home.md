@@ -77,10 +77,36 @@ d)
 ## Components and subcomponents used and their working principles
 |Sl.No.|Component name|Principle|Quantity|
 |------|--------------|----------|-------|
-|01.|Arduino Mega|-|01|
+|01.|Arduino Mego|-|01|
 |02.|DC Motors|Electromagnetic induction|02|
 |03.|Servo motors|pulse width modulation signal|02|
-|04.|
-1. what are the source of reference for the project?
-1. What is cost of estimation of robot?
-1.observe in local market, and various labs of the colleges and in and around your locality to find out relevant hints and ideas which can be helpful for your project.List out at least 5 such observations,for each observation give A brief description with images. 
+|04.|IR sensor|Detection of the motion|01|
+|05.|Jumper wires|-|approx.25|
+|06.|Breadboard|-|01|
+|07.|Fibre arms for action|-|04|
+|08.|DC adapter|mutual induction|01|
+# 1. what are the source of reference for the project?
+
+###  Local market, and various labs of the colleges and in and around locality to find out relevant hints and ideas which can be helpful for the project.
+a)Tweak labs,KLETECH,Vidyanagar,Hubli.
+b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
+
+
+## Cost Estimation for the project.
+|Sl.No.|Component name|Price(in Rs)|
+|------|--------------|-----|
+|01.|Arduino Mego|950|
+|02.|DC Motors|2*170|
+|03.|Servo motors|2*170|
+|04.|IR sensor|60|
+|05.|Jumper wires|75|
+|06.|Breadboard|90|
+|07.|Fibre arms for action|100|
+|08.|12V adapter|200|
+|-|Total|2295|
+
+
+
+
+
+
