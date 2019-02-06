@@ -2,7 +2,7 @@
 ## Need Statement.
 For an upcoming event in KLETECH and also to meet the need of various music lovers there is need for the robot which can play musical instrument to entertain audience.
 ## Gathering Pertinent Information
-### 1.Introduction
+### 1.What kind of information sources are to be searched?
   Our team has referred to many websites and existing examples related to the Robot Musicians.Youtube,wikipedia,arudino and other leading websites are our references.As there are unavailability of the musicians at the time needed,normal people cant afford their expenses.In order to meet all the expectations there is a need of Robot Musicians.
 
   A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically.Robots can be guided by an external control device or the control may be embedded within. Robots may be constructed to take on human form but most robots are machines designed to perform a task with no regard to how they look.
@@ -12,7 +12,7 @@ Robot Musician is typical robot that performs the particular,inspiring,meaningfu
  
          
         
-### 2.Existing Solutions.
+### 2.What are the existing solutions to the problem? 
 Some examples of the robot musicians that we referred  are:
 ### a)Haile
    Haile (pronounced Hi-lee) is a robot percussionist developed by the Georgia Institute of Technology that listens to music in real time and creates an accompanying beat. The robot was designed in 2006 by Georgia Tech's professor of musical technology, Gil Weinberg.Driscoll's initial goal for making Haile was to combine the use of auditory input and robotics to create a musical experience that would lead to further human–robot interaction. But Haile wasn't designed to replace human musicians, but rather to accompany them with expressive playing.
@@ -66,8 +66,9 @@ Robot party drumkit.
 Compressorhead
 
   
-### 3.DIY projects referred:
+### 3.Have you gone through any DIY project?
 
+Yes we have gone through some DIY projects:
  a)Robot arm using arudino (source:https://www.youtube.com/watch?v=_B3gWd3A_SI)
 
  b)Robot party drumkit(source:https://www.instructables.com/id/Robot-Party-Drumkit/)
@@ -75,7 +76,7 @@ Compressorhead
 c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 
 
-## 4.Components and subcomponents used and their working principles
+## 4.What all components &sub components do you feel are neede for your project?List out each component with details you have found out
 |Sl.No.|Component name|Principle|Quantity|
 |------|--------------|----------|-------|
 |01.|Arduino Mego|-|01|
@@ -87,14 +88,13 @@ c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 |07.|Fibre arms for action|-|04|
 |08.|DC adapter|mutual induction|01|
 
-##  5.Local market, and various labs of the colleges and in and around locality to find out relevant hints and ideas which can be helpful for the project.
-
+##  5.Observe in a local market,online market,and various lab in your college an in and around your locality to findout relevant hints and ideas which can be helpful for your project.
 a)Tweak labs,KLETECH,Vidyanagar,Hubli.
 
 b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 
 
-## 6.Cost Estimation for the project.
+## 6.Calculate Cost Estimation for the existing solution.
 |Sl.No.|Component name|Price(in Rs)|
 |------|--------------|-----|
 |01.|Arduino Mego|950|
@@ -106,6 +106,7 @@ b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 |07.|Fibre arms for action|100|
 |08.|12V adapter|200|
 |-|Total|2295|
+
 
 ## 7.Source of Reference:
    Websites referred:
