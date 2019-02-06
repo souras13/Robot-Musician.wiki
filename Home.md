@@ -74,7 +74,6 @@ Compressorhead
 
 c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 
-d)
 
 ## Components and subcomponents used and their working principles
 |Sl.No.|Component name|Principle|Quantity|
