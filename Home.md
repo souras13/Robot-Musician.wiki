@@ -2,7 +2,7 @@
 ## Need Statement.
 For an upcoming event in KLETECH and also to meet the need of various music lovers there is need for the robot which can play musical instrument to entertain audience.
 ## Gathering Pertinent Information
-### Introduction
+### 1.Introduction
   Our team has referred to many websites and existing examples related to the Robot Musicians.Youtube,wikipedia,arudino and other leading websites are our references.As there are unavailability of the musicians at the time needed,normal people cant afford their expenses.In order to meet all the expectations there is a need of Robot Musicians.
 
   A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically.Robots can be guided by an external control device or the control may be embedded within. Robots may be constructed to take on human form but most robots are machines designed to perform a task with no regard to how they look.
@@ -12,7 +12,7 @@ Robot Musician is typical robot that performs the particular,inspiring,meaningfu
  
          
         
-### Existing Solutions.
+### 2.Existing Solutions.
 Some examples of the robot musicians that we referred  are:
 ### a)Haile
    Haile (pronounced Hi-lee) is a robot percussionist developed by the Georgia Institute of Technology that listens to music in real time and creates an accompanying beat. The robot was designed in 2006 by Georgia Tech's professor of musical technology, Gil Weinberg.Driscoll's initial goal for making Haile was to combine the use of auditory input and robotics to create a musical experience that would lead to further human–robot interaction. But Haile wasn't designed to replace human musicians, but rather to accompany them with expressive playing.
@@ -66,7 +66,7 @@ Robot party drumkit.
 Compressorhead
 
   
-## DIY projects referred:
+### 3.DIY projects referred:
 
  a)Robot arm using arudino (source:https://www.youtube.com/watch?v=_B3gWd3A_SI)
 
@@ -75,7 +75,7 @@ Compressorhead
 c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 
 
-## Components and subcomponents used and their working principles
+## 4.Components and subcomponents used and their working principles
 |Sl.No.|Component name|Principle|Quantity|
 |------|--------------|----------|-------|
 |01.|Arduino Mego|-|01|
@@ -87,14 +87,14 @@ c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 |07.|Fibre arms for action|-|04|
 |08.|DC adapter|mutual induction|01|
 
-##  Local market, and various labs of the colleges and in and around locality to find out relevant hints and ideas which can be helpful for the project.
+##  5.Local market, and various labs of the colleges and in and around locality to find out relevant hints and ideas which can be helpful for the project.
 
 a)Tweak labs,KLETECH,Vidyanagar,Hubli.
 
 b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 
 
-## Cost Estimation for the project.
+## 6.Cost Estimation for the project.
 |Sl.No.|Component name|Price(in Rs)|
 |------|--------------|-----|
 |01.|Arduino Mego|950|
@@ -107,7 +107,7 @@ b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 |08.|12V adapter|200|
 |-|Total|2295|
 
-## Source of Reference:
+## 7.Source of Reference:
    Websites referred:
 1. Haile robot:https://en.wikipedia.org/wiki/Haile_(robot)
    
