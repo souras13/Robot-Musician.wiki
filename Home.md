@@ -112,6 +112,8 @@ b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 
 ## 7.Source of Reference:
    Websites referred:
+
+
 1. Haile robot:https://en.wikipedia.org/wiki/Haile_(robot)
    
 2.Toyota partner robot:https://www.toyota-global.com/innovation/partner_robot/
