@@ -78,7 +78,7 @@ a)Robot arm using arudino (source:https://www.youtube.com/watch?v=_B3gWd3A_SI)
 c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 
 
-## 4.What all components &sub components do you feel are neede for your project?List out each component with details you have found out
+###  4.What all components &sub components do you feel are neede for your project?List out each component with details you have found out
 |Sl.No.|Component name|Principle|Quantity|
 |------|--------------|----------|-------|
 |01.|Arduino Mego|-|01|
@@ -90,13 +90,13 @@ c)Control DC Motor Position(source:https://www.youtube.com/watch?v=vjyHRoYcBfo)
 |07.|Fibre arms for action|-|04|
 |08.|DC adapter|mutual induction|01|
 
-##  5.Observe in a local market,online market,and various lab in your college an in and around your locality to findout relevant hints and ideas which can be helpful for your project.
+###  5.Observe in a local market,online market,and various lab in your college an in and around your locality to findout relevant hints and ideas which can be helpful for your project.
 a)Tweak labs,KLETECH,Vidyanagar,Hubli.
 
 b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 
 
-## 6.Calculate Cost Estimation for the existing solution.
+### 6.Calculate Cost Estimation for the existing solution.
 |Sl.No.|Component name|Price(in Rs)|
 |------|--------------|-----|
 |01.|Arduino Mego|950|
@@ -110,7 +110,7 @@ b)Eleckzone,Opp.of KLETECH,Vidyanagr,Hubli.
 |-|Total|2295|
 
 
-## 7.Source of Reference:
+###  7.Source of Reference:
    Websites referred:
 
 
