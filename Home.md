@@ -3,7 +3,7 @@
 For an upcoming event in KLETECH and also to meet the need of various music lovers there is need for the robot which can play musical instrument to entertain audience.
 ## Gathering Pertinent Information
 ### 1.What kind of information sources are to be searched?
-  Our team has referred to many websites and existing examples related to the Robot Musicians.Youtube,wikipedia,arudino and other leading websites are our references.As there are unavailability of the musicians at the time needed,normal people cant afford their expenses.In order to meet all the expectations there is a need of Robot Musicians.
+  Our team has referred to many websites and existing examples related to the Robot Musicians.Youtube,wikipedia,arudino,instructables,mechatronics and other leading websites are our references.As there are unavailability of the musicians at the time needed,normal people cant afford their expenses.In order to meet all the expectations there is a need of Robot Musicians.
 
   A robot is a machine—especially one programmable by a computer— capable of carrying out a complex series of actions automatically.Robots can be guided by an external control device or the control may be embedded within. Robots may be constructed to take on human form but most robots are machines designed to perform a task with no regard to how they look.
         
