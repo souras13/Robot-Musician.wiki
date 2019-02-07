@@ -32,9 +32,9 @@ The Toyota Partner Robots are a series of humanoid robots developed by Toyota. T
 Toyato partner robot.
 
 ### c)Shimon robotic musician.
- Shimon is a robotic musician, built to explore and research robotic musical improvisation in human-robot joint ensembles. I worked on it in Gil Weinberg’s Georgia Tech Center for Music Technology.
+ Shimon is a robotic musician, built to explore and research robotic musical improvisation in human-robot joint ensembles. They worked on it in Gil Weinberg’s Georgia Tech Center for Music Technology.
 
-Recognizing that music is not just about note production, but also about communicating with band members and audiences, I set out adding a socially expressive head to the robot. Using a combination of techniques from animation, architecture, motion design, and mechanical engineering, this non-anthropomorphic robot is capable of high expressivity, despite very few degrees-of-freedom. The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
+Recognizing that music is not just about note production, but also about communicating with band members and audiences, they set it out adding a socially expressive head to the robot. Using a combination of techniques from animation, architecture, motion design, and mechanical engineering, this non-anthropomorphic robot is capable of high expressivity, despite very few degrees-of-freedom. The robot is used in research at the Georgia Institute of Technology, and in musical performances worldwide.
  ![](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon_1920x552.jpg)
 
 Shimon robot.
